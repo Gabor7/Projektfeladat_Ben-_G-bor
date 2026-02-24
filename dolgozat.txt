@@ -1,0 +1,4 @@
+Az objektum orientált programozás (OOP) azért jött létre, hogy az 1960-as években egyre összetettebbé és bonyolultabbá váló programokban csökkentsék a meglévő hibákat. A használt adatszerkezetekben több alkalommal szerepeltek szöveges adatok, dátumok és egyéb nem numerikus adatok. A szoftverek fejlesztésén munkacsoportok kezdtek dolgozni. Szükség volt olyan programozási elméleti megoldásra, amelyben a kezelendő adatok és az azokat kezelő kód szorosan összetartozik, továbbá a munkacsoportokban a különböző fejlesztők egymás kódjaiból csak a szükséges részeket láthatták és használhatták fel.
+
+Osztály - Class
+Az osztály egy összetett adattípus és leginkább a struktúrákhoz hasonlítható. Több, mint adattípus, mert nem csak adatokat tárolhatunk egy osztályban, hanem az osztály szerves részét képezik az adatokat feldolgozó kódok is. Az osztály definíciójakor az adatszerkezet és az adatok feldolgozásához szükséges kódot hozzuk létre.
