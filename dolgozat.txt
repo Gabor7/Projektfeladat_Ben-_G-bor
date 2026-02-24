@@ -11,3 +11,7 @@ születési időpontja
 fajta
 Nem
 jóllakottság
+
+Osztály - Class
+Az osztály egy összetett adattípus és leginkább a struktúrákhoz hasonlítható. Több, mint adattípus, mert nem csak adatokat tárolhatunk egy osztályban, hanem az osztály szerves részét képezik az adatokat feldolgozó kódok is. Az osztály definíciójakor az adatszerkezet és az adatok feldolgozásához szükséges kódot hozzuk létre.
+Adattagok vagy tulajdonságok (property)
