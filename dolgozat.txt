@@ -2,3 +2,12 @@ Az objektum orientált programozás (OOP) azért jött létre, hogy az 1960-as �
 
 Osztály - Class
 Az osztály egy összetett adattípus és leginkább a struktúrákhoz hasonlítható. Több, mint adattípus, mert nem csak adatokat tárolhatunk egy osztályban, hanem az osztály szerves részét képezik az adatokat feldolgozó kódok is. Az osztály definíciójakor az adatszerkezet és az adatok feldolgozásához szükséges kódot hozzuk létre.
+Adattagok vagy tulajdonságok (property)
+
+Az osztály valamilyen szempontból több együtt tárolandó és feldolgozandó adat összessége. Például ha egy kutya állapotát leíró tulajdonságokat adattagoknak is hívhatjuk. Az adattagok önmagukban csak tárolják egy kutya tulajdonságait, de azokat nem változtathatják meg.
+
+nev
+születési időpontja
+fajta
+Nem
+jóllakottság
